@@ -1,3 +1,4 @@
+package com.fawry.quantum;
 public class ElectricEngine implements Engine {
     private int internalSpeed = 0;
 

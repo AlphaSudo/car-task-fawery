@@ -1,3 +1,4 @@
+package com.fawry.quantum;
 public class HybridEngine implements Engine {
     private Engine gasEngine;
     private Engine electricEngine;
